@@ -6,12 +6,7 @@ needed: the drive, the GPS noise and the tunnels where GPS drops out are all
 generated. It is a C port of an earlier C++ version and prints the same numbers
 for the same options.
 
-## Quick start (Garuda Linux)
-
-```sh
-sudo pacman -S --needed base-devel   # gcc, make; usually already installed
-make                                 # build, run the 126 tests, then run the demo
-```
+## Quick start
 
 The demo writes `output/results.csv` and `output/track.svg`. Open the SVG in a
 browser to see the true path, the noisy GPS dots, the filter's track and the
