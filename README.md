@@ -1,4 +1,4 @@
-# gps_kalman (C)
+# Two Param Kalman Filter (C)
 
 A small C11 program that simulates a car driving with a noisy GPS receiver and
 cleans up the track with a Kalman filter. No hardware and no data download are
