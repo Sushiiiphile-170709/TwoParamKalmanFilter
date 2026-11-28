@@ -37,8 +37,8 @@ src/       implementation, one .c file per header, plus main.c
 tests/     Unity tests, one file per module
   vendor/unity/   Unity 2.6.0 (MIT), copied in so nothing has to be installed
 data/      mock data: route and GPS outage files
-build/     compiled files (not tracked by git)
-output/    CSV and SVG written by the demo (not tracked by git)
+build/     compiled files 
+output/    CSV and SVG written by the demo 
 ```
 
 | Module | What it does |
