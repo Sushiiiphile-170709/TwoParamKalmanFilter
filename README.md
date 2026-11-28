@@ -148,13 +148,6 @@ To run the tests under AddressSanitizer and UBSan (this also checks for leaks):
 make clean && make test CFLAGS="-std=c11 -O1 -g -fsanitize=address,undefined"
 ```
 
-## Differences from the C++ version
-
-- The numbers are the same. For six different option sets, stdout, `results.csv` and `track.svg` matched the C++ program byte for byte. This works because `rng.c` reproduces the C++ random number stream for a given seed.
-- Exceptions became status codes.
-- Matrices have a fixed capacity of 4x4 instead of being templates.
-- Option values are parsed strictly (`--seed -1` or `--gps-noise abc` are errors). An invalid origin is rejected before any work is done.
-- New: `--route`, `--dropouts` and the `data/` files.
 
 ## Limits
 
