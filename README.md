@@ -3,8 +3,7 @@
 A small C11 program that simulates a car driving with a noisy GPS receiver and
 cleans up the track with a Kalman filter. No hardware and no data download are
 needed: the drive, the GPS noise and the tunnels where GPS drops out are all
-generated. It is a C port of an earlier C++ version and prints the same numbers
-for the same options.
+generated.
 
 ## Quick start
 
